@@ -1,0 +1,279 @@
+
+<!DOCTYPE html>
+<html lang="am">
+<head>
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color"
+        content="#075e3c">
+
+  <meta name="description"
+        content="Jemal Muslim Qur'an & Hadith AI - Islamic Knowledge Assistant">
+
+  <meta name="apple-mobile-web-app-capable"
+        content="yes">
+
+  <meta name="apple-mobile-web-app-status-bar-style"
+        content="black-translucent">
+
+  <meta name="apple-mobile-web-app-title"
+        content="Jemal Muslim AI">
+
+  <title>Jemal Muslim Qur'an & Hadith AI</title>
+
+  <!-- APP ICON -->
+  <link rel="icon"
+        type="image/png"
+        sizes="192x192"
+        href="./icon-192.png">
+
+  <link rel="apple-touch-icon"
+        sizes="192x192"
+        href="./icon-192.png">
+
+  <!-- PWA MANIFEST -->
+  <link rel="manifest"
+        href="./manifest.json">
+
+  <!-- STYLESHEET -->
+  <link rel="stylesheet"
+        href="./style.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+
+    <div class="header-content">
+
+      <div class="logo">
+
+        <span class="logo-icon">☪</span>
+
+        <div>
+          <strong>Jemal Muslim AI</strong>
+
+          <small>
+            Qur'an • Hadith • Islamic Knowledge
+          </small>
+        </div>
+
+      </div>
+
+      <button
+        id="themeToggle"
+        class="theme-toggle"
+        onclick="toggleTheme()"
+        aria-label="Toggle Dark Mode">
+
+        🌙
+
+      </button>
+
+    </div>
+
+  </header>
+
+
+  <!-- MAIN -->
+  <main class="container">
+
+    <!-- HERO -->
+    <section class="hero">
+
+      <div class="hero-icon">📖</div>
+
+      <h1>
+        Jemal Muslim Qur'an & Hadith AI
+      </h1>
+
+      <p>
+        ቁርኣን፣ ሀዲስ እና የእስልምና ጥያቄዎችን
+        በAI ይጠይቁ።
+      </p>
+
+
+      <!-- LANGUAGES -->
+      <div class="language-buttons">
+
+        <button onclick="setLanguage('am')">
+          🇪🇹 አማርኛ
+        </button>
+
+        <button onclick="setLanguage('om')">
+          🇪🇹 Afaan Oromoo
+        </button>
+
+        <button onclick="setLanguage('ar')">
+          🇸🇦 العربية
+        </button>
+
+        <button onclick="setLanguage('en')">
+          🇬🇧 English
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- CHAT -->
+    <section class="chat-box">
+
+      <div class="chat-heading">
+
+        <span>☪</span>
+
+        <div>
+
+          <strong>
+            Jemal Muslim AI
+          </strong>
+
+          <small>
+            ● Online AI Assistant
+          </small>
+
+        </div>
+
+      </div>
+
+
+      <!-- MESSAGES -->
+      <div
+        id="messages"
+        class="messages">
+
+        <div class="message ai">
+
+          <div class="avatar">
+            ☪
+          </div>
+
+          <div class="bubble">
+
+            <strong>
+              Jemal Muslim AI
+            </strong>
+
+            <p>
+              السلام عليكم ورحمة الله وبركاته
+            </p>
+
+            <p>
+              እንኳን ወደ Jemal Muslim Qur'an & Hadith AI
+              በደህና መጡ።
+              የቁርኣን፣ የሀዲስ እና የእስልምና
+              ጥያቄዎን ይጠይቁኝ።
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- TYPING -->
+      <div
+        class="typing"
+        id="typing">
+
+        <span class="typing-dots">
+          ● ● ●
+        </span>
+
+        Jemal Muslim AI እያዘጋጀ ነው...
+
+      </div>
+
+
+      <!-- INPUT -->
+      <div class="input-area">
+
+        <textarea
+          id="userInput"
+          placeholder="የቁርኣን ወይም የሀዲስ ጥያቄዎን ይጻፉ..."
+          rows="2">
+        </textarea>
+
+        <button
+          id="sendButton"
+          onclick="sendMessage()">
+
+          ➤
+
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- QUICK QUESTIONS -->
+    <section class="quick">
+
+      <button
+        onclick="askQuestion('ሱረቱል ፋቲሓን በአማርኛ ከተፍሲር ጋር አብራራልኝ')">
+
+        📖 ቁርኣን
+
+      </button>
+
+
+      <button
+        onclick="askQuestion('ሰሂህ ሀዲስ ምንድነው? ምሳሌዎችንም ስጠኝ')">
+
+        📚 ሀዲስ
+
+      </button>
+
+
+      <button
+        onclick="askQuestion('ስለ ሶላት በቁርኣንና በሰሂህ ሀዲስ አብራራልኝ')">
+
+        🕌 ሶላት
+
+      </button>
+
+
+      <button
+        onclick="askQuestion('የረመዳን ጾም የሚመለከቱ ዋና ህጎችን ከማጣቀሻ ጋር ንገረኝ')">
+
+        🌙 ረመዳን
+
+      </button>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer>
+
+    <div class="footer-logo">
+      ☪ Jemal Muslim AI
+    </div>
+
+    <p>
+      Jemal Muslim Qur'an & Hadith AI
+    </p>
+
+    <small>
+      የሚሰጠው መረጃ ለትምህርት ነው።
+      ለፈትዋ የታመነ የእውቀት ሰውን ያማክሩ።
+    </small>
+
+  </footer>
+
+
+  <!-- JAVASCRIPT -->
+  <script src="./app.js"></script>
+
+</body>
+</html>
